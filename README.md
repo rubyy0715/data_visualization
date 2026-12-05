@@ -17,10 +17,13 @@ Variables used: total population, county, PM2.5 and PM2.5 percentile, lead and l
 ## What the dashboard shows
 
 **Graph 1 — Total Population in Bay Area Counties, 2019:** Santa Clara had the largest population, followed by Alameda. Napa had the smallest, followed by Marin and Solano.
+![Dashboard overview1](Graph1.png)
 
 **Graph 2 — PM2.5 and Asthma by County:** County-mean PM2.5 percentile compared with mean asthma ED visit rate. There was no clear county-level association between PM2.5 percentile and asthma. Solano had the highest mean asthma ED visit rate (106.0), although its mean PM2.5 percentile was only 25.6. Alameda had the second-highest mean asthma rate (69.6).
+![Dashboard overview2](Graph2.png)
 
 **Graph 3 — Lead and Asthma by Housing Burden:** Tract-level lead percentile compared with asthma ED visit rate, split into Low and High housing burden panels (split at the median housing burden percentile). At higher lead percentiles, asthma tended to be higher in tracts with high housing burden. A Top 10 tracts table summarises the highest lead and asthma tracts in each housing burden group.
+![Dashboard overview3](Graph3.png)
 
 ## Methods
 
