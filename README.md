@@ -1,11 +1,9 @@
-# Asthma and Environmental Risk Factors in Bay Area Communities
-
-**Interactive Flexdashboard**
-
-**UC Berkeley Data Visualization for Public Health**
+# Asthma and Environmental Risk Factors in Bay Area Communities - Interactive Flexdashboard
 
 **Author:** Ruby Yun
-
+**Course:** UC Berkeley Data Visualization for Public Health
+**Author:** Ruby Yun
+**Date:** December 2026
 
 ## Research focus
 
