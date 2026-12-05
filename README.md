@@ -1,4 +1,4 @@
-# Asthma and Environmental Risk Factors in Bay Area Communities - Interactive Flexdashboard
+# Asthma and Environmental Risk Factors in Bay Area Communities: Interactive Flexdashboard
 
 **Course:** UC Berkeley Data Visualization for Public Health
 
