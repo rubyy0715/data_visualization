@@ -11,7 +11,9 @@ This dashboard examines the association between environmental risk factors and a
 ## Data
 
 Source: CalEnviroScreen (CES) 4.0, calenvironment.xlsx, from the Office of Environmental Health Hazards Assessment (OEHHA), California EPA.
+
 Coverage: 1,581 census tracts across nine Bay Area counties: Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa Clara, Solano, and Sonoma.
+
 Variables used: total population, county, PM2.5 and PM2.5 percentile, lead and lead percentile, asthma and asthma percentile, housing burden and housing burden percentile. Total population data are from 2019.
 
 ## What the dashboard shows
