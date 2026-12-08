@@ -30,6 +30,8 @@ Variables used: total population, county, PM2.5 and PM2.5 percentile, lead and l
 
 ![Dashboard overview3](Graph3.png)
 
+![Dashboard overview1](Table1.png)
+
 ## Methods
 
 Cleaned the CES 4.0 data in R with dplyr and janitor, filtering to the nine Bay Area counties and selecting 10 variables.
